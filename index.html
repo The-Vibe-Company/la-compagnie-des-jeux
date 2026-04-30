@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang='fr'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+    <title>La Compagnie des Jeux</title>
+    <link rel='icon' type='image/svg+xml' href='/favicon.svg' />
+    <link rel='preconnect' href='https://fonts.googleapis.com' />
+    <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin />
+    <link
+      href='https://fonts.googleapis.com/css2?family=Anton&family=Onest:wght@300;400;500;600;700;800;900&family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&family=Manrope:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap'
+      rel='stylesheet'
+    />
+    <script src='https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js'></script>
+    <link rel='stylesheet' href='/styles.css' />
+  </head>
+  <body>
+    <div class='page-noise' aria-hidden='true'></div>
+    <div class='page-vignette' aria-hidden='true'></div>
+
+    <!-- ════════════════════ HOME — La Compagnie des Jeux ════════════════════ -->
+    <main id='home-view' class='home-view'>
+      <header class='home-header'>
+        <h1 class='home-title' aria-label='La Compagnie des Jeux'>
+          <span class='home-line home-line-1'>LA</span>
+          <span class='home-line home-line-2'>COMPAGNIE</span>
+          <span class='home-line home-line-3'>DES&nbsp;JEUX</span>
+        </h1>
+        <div class='home-meta'>
+          <p class='home-tagline'>Jeux web faits main</p>
+          <p class='home-tagline-foot'>
+            <span class='home-tagline-strike'>(pas du tout,</span>
+            <span> c'est l'IA qui a tout fait.)</span>
+          </p>
+        </div>
+        <div class='home-rule' aria-hidden='true'></div>
+      </header>
+
+      <section class='home-shelf'>
+        <div class='shelf-meta'>
+          <span class='shelf-label'>Catalogue</span>
+          <span class='shelf-counter' id='shelfCounter'>01 / 01</span>
+        </div>
+        <ol class='home-grid'>
+          <li class='game-card' data-game='chrono-bastion' tabindex='0' role='button' aria-label='Lancer Chrono Bastion'>
+            <figure class='card-still'>
+              <img class='card-still-img' src='/games/chrono-bastion.png' alt="Capture d'écran de Chrono Bastion" loading='lazy' width='720' height='540' />
+              <figcaption class='card-still-tag'>I</figcaption>
+            </figure>
+            <div class='card-meta'>
+              <h2 class='card-title'>CHRONO BASTION</h2>
+              <p class='card-desc'>Tower defense évolutif. Neuf millénaires sur une seule carte.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <footer class='home-foot'>
+        <span>The Vibe Company</span>
+        <span class='home-foot-dot' aria-hidden='true'></span>
+        <span>2026</span>
+        <span class='home-foot-dot' aria-hidden='true'></span>
+        <span>Volume I</span>
+      </footer>
+    </main>
+
+    <!-- ════════════════════ GAME : CHRONO BASTION ════════════════════ -->
+    <main id='game-view' class='shell' hidden>
+      <header class='titlebar'>
+        <button class='back-button' id='backToHome' type='button' aria-label="Retour à l'Anthologie">
+          <iconify-icon icon='game-icons:return-arrow'></iconify-icon>
+          <span>L'Anthologie</span>
+        </button>
+        <div class='title-copy'>
+          <p class='eyebrow'>
+            <span class='eyebrow-mark'>※</span>
+            <span class='eyebrow-text'>Codex des Âges</span>
+            <span class='eyebrow-dot' aria-hidden='true'></span>
+            <span class='eyebrow-vol'>Vol. <em>I</em>&nbsp;·&nbsp;Folio Vivant</span>
+          </p>
+          <h1 class='title-mark'>
+            <span class='title-line'>Chrono</span>
+            <span class='title-line title-italic'>Bastion</span>
+          </h1>
+        </div>
+        <div class='title-rule' aria-hidden='true'></div>
+      </header>
+
+      <section class='game-layout'>
+        <aside class='sidebar sidebar-left'>
+          <section class='panel-card hero-card'>
+            <div class='codex-corner codex-corner-tl' aria-hidden='true'></div>
+            <div class='codex-corner codex-corner-tr' aria-hidden='true'></div>
+            <div class='codex-corner codex-corner-bl' aria-hidden='true'></div>
+            <div class='codex-corner codex-corner-br' aria-hidden='true'></div>
+            <p class='hero-eyebrow'>
+              <span>Annus</span>
+              <span class='hero-eyebrow-dash' aria-hidden='true'></span>
+              <span id='ageValue' class='hero-eyebrow-age'>Âge des Tribus</span>
+            </p>
+            <strong id='yearValue' class='hero-year'>-4000</strong>
+            <ol class='era-rail' id='eraRail'>
+              <li data-era='0' title='Âge des Tribus'><span class='era-dot'></span><span class='era-label'>Tribus</span></li>
+              <li data-era='1' title='Âge du Bronze'><span class='era-dot'></span><span class='era-label'>Bronze</span></li>
+              <li data-era='2' title='Âge Féodal'><span class='era-dot'></span><span class='era-label'>Féodal</span></li>
+              <li data-era='3' title='Âge Industriel'><span class='era-dot'></span><span class='era-label'>Indus.</span></li>
+              <li data-era='4' title='Âge Quantique'><span class='era-dot'></span><span class='era-label'>Quant.</span></li>
+              <li data-era='5' title='Âge de Singularité'><span class='era-dot'></span><span class='era-label'>Sing.</span></li>
+            </ol>
+          </section>
+
+          <section class='panel-card stats-card'>
+            <div class='stat-grid'>
+              <div class='stat-cell stat-score' title='Score total'>
+                <iconify-icon icon='game-icons:trophy' class='stat-icon'></iconify-icon>
+                <div>
+                  <span class='stat-label'>Score</span>
+                  <strong id='scoreValue'>0</strong>
+                </div>
+              </div>
+              <div class='stat-cell stat-wave' title='Vague en cours'>
+                <iconify-icon icon='game-icons:big-wave' class='stat-icon'></iconify-icon>
+                <div>
+                  <span class='stat-label'>Vague</span>
+                  <strong id='waveValue'>00</strong>
+                </div>
+              </div>
+              <div class='stat-cell stat-lives' title='Intégrité du bastion'>
+                <iconify-icon icon='game-icons:stone-tower' class='stat-icon'></iconify-icon>
+                <div>
+                  <span class='stat-label'>Mur</span>
+                  <strong id='livesValue'>20</strong>
+                </div>
+              </div>
+              <div class='stat-cell stat-credits' title='Or disponible'>
+                <iconify-icon icon='game-icons:two-coins' class='stat-icon'></iconify-icon>
+                <div>
+                  <span class='stat-label'>Or</span>
+                  <strong id='creditsValue'>480</strong>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class='panel-card panel-fill'>
+            <div class='card-head'>
+              <p class='panel-label'>Lignées</p>
+              <span class='card-note'>Recrutement</span>
+            </div>
+            <div class='tower-buttons scroll-stack' id='unitButtons'></div>
+          </section>
+
+          <section class='panel-card preview-card preview-compact'>
+            <p class='panel-label'>Vague suivante</p>
+            <div class='preview-list' id='wavePreview'></div>
+          </section>
+        </aside>
+
+        <section class='map-column'>
+          <div class='canvas-shell'>
+            <div class='canvas-header'>
+              <span class='canvas-tag'><span class='tag-dot'></span>Frontière temporelle</span>
+              <span class='canvas-tag-soft'><iconify-icon icon='game-icons:click'></iconify-icon> Clic = déployer / sélectionner</span>
+            </div>
+            <div id='game-root' aria-label='Zone de jeu tower defense'></div>
+          </div>
+
+          <section class='intermission-overlay' id='intermissionOverlay' hidden>
+            <div class='intermission-card'>
+              <div class='intermission-head'>
+                <div class='intermission-head-copy'>
+                  <p class='panel-label'><iconify-icon icon='game-icons:scroll-unfurled' class='label-icon'></iconify-icon>Conseil inter-vague <span id='intermissionCycle' class='label-soft'>· Cycle 00</span></p>
+                  <h2>Prépare la prochaine vague</h2>
+                  <div class='intermission-summary' id='intermissionSummary'></div>
+                </div>
+                <div class='intermission-head-actions'>
+                  <span class='credits-pill'><iconify-icon icon='game-icons:two-coins'></iconify-icon><strong id='councilCredits'>340</strong></span>
+                  <button class='ghost-button' id='intermissionCloseButton' type='button'><iconify-icon icon='game-icons:cancel'></iconify-icon> Fermer</button>
+                </div>
+              </div>
+              <div class='intermission-meta' id='intermissionMetrics' hidden></div>
+
+              <div class='intermission-grid'>
+                <section class='intermission-panel science-panel'>
+                  <div class='intermission-panel-head'>
+                    <p class='panel-label'><iconify-icon icon='game-icons:beaker' class='label-icon'></iconify-icon>Science</p>
+                    <span class='card-note badge-note' id='researchState'>Ouvert</span>
+                  </div>
+                  <div class='intermission-research-list' id='intermissionResearchList'></div>
+                </section>
+
+                <section class='intermission-panel intermission-side-panel'>
+                  <div class='intermission-panel-head'>
+                    <p class='panel-label'><iconify-icon icon='game-icons:crossed-swords' class='label-icon'></iconify-icon>Armée</p>
+                    <span class='card-note badge-note'>Préparation</span>
+                  </div>
+                  <div class='intermission-unit-list' id='intermissionUnitList'></div>
+                  <div class='intermission-actions'>
+                    <button id='intermissionOpenMapButton' type='button'><iconify-icon icon='game-icons:position-marker'></iconify-icon> Placer</button>
+                    <button id='intermissionStartButton' class='primary-button' type='button'><iconify-icon icon='game-icons:play-button'></iconify-icon> Lancer la vague</button>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <aside class='sidebar sidebar-right'>
+          <section class='panel-card selection-card'>
+            <div class='card-head'>
+              <p class='panel-label'><iconify-icon icon='game-icons:targeted' class='label-icon'></iconify-icon>Escouade</p>
+              <span class='card-note'>Sélection</span>
+            </div>
+            <h2 id='selectedUnitName'>Aucune unité sélectionnée</h2>
+            <p class='selection-copy' id='selectedUnitMeta'></p>
+            <p class='selection-stats' id='selectedUnitStats'></p>
+            <div class='command-buttons action-buttons'>
+              <button id='upgradeButton'><iconify-icon icon='game-icons:upgrade'></iconify-icon><span class='btn-label'>Améliorer</span></button>
+              <button id='mergeButton'><iconify-icon icon='game-icons:atom-core'></iconify-icon><span class='btn-label'>Fusionner</span></button>
+              <button id='sellButton'><iconify-icon icon='game-icons:price-tag'></iconify-icon><span class='btn-label'>Vendre</span></button>
+              <button id='deselectButton'><iconify-icon icon='game-icons:cancel'></iconify-icon><span class='btn-label'>Désélect.</span></button>
+            </div>
+          </section>
+
+          <section class='panel-card compact-card'>
+            <div class='command-buttons'>
+              <button id='intermissionOpenButton'><iconify-icon icon='game-icons:scroll-unfurled'></iconify-icon> Conseil inter-vague</button>
+              <button id='startWaveButton' class='primary-button'><iconify-icon icon='game-icons:play-button'></iconify-icon> Lancer la vague</button>
+              <button id='pauseButton'><iconify-icon icon='game-icons:pause-button'></iconify-icon> Pause</button>
+            </div>
+            <p class='hint' id='messageBox'></p>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <!-- ════════════════════ ROUTER ════════════════════ -->
+    <script type='module'>
+      const homeView = document.getElementById('home-view');
+      const gameView = document.getElementById('game-view');
+      let gameLoaded = false;
+
+      function showHome() {
+        homeView.hidden = false;
+        gameView.hidden = true;
+        document.body.classList.remove('view-game');
+        document.body.classList.add('view-home');
+        window.scrollTo(0, 0);
+        if (location.hash) history.replaceState(null, '', location.pathname);
+      }
+
+      async function showGame(id) {
+        if (id !== 'chrono-bastion') return;
+        // Reset scroll BEFORE switching so the shell starts at top
+        window.scrollTo(0, 0);
+        homeView.hidden = true;
+        gameView.hidden = false;
+        document.body.classList.remove('view-home');
+        document.body.classList.add('view-game');
+        if (!gameLoaded) {
+          gameLoaded = true;
+          await import('/src/main.ts');
+        }
+        // Reset again post-load in case Phaser canvas changed layout
+        requestAnimationFrame(() => window.scrollTo(0, 0));
+        if (location.hash !== '#chrono-bastion') {
+          history.replaceState(null, '', '#chrono-bastion');
+        }
+      }
+
+      // Card click handlers
+      document.querySelectorAll('.game-card[data-game]').forEach((card) => {
+        const id = card.dataset.game;
+        card.addEventListener('click', () => showGame(id));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            showGame(id);
+          }
+        });
+      });
+
+      // Back button
+      document.getElementById('backToHome')?.addEventListener('click', showHome);
+
+      // Hash routing on initial load
+      if (location.hash === '#chrono-bastion') {
+        showGame('chrono-bastion');
+      } else {
+        showHome();
+      }
+
+      // Esc to go back to home from game
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !gameView.hidden) {
+          // Only if no modal/intermission open
+          const overlay = document.getElementById('intermissionOverlay');
+          if (overlay?.hidden) showHome();
+        }
+      });
+    </script>
+  </body>
+</html>

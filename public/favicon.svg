@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="geometricPrecision">
+  <!-- Ink slab -->
+  <rect width="64" height="64" fill="#0d0c08"/>
+
+  <!-- Inner field with paper-warm bevel (subtle inset) -->
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#f3eedf" stroke-width="1.2" stroke-opacity="0.18"/>
+
+  <!-- "LA" — small editorial top label, generous tracking -->
+  <text x="32" y="22"
+        font-family="'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif"
+        font-size="13"
+        font-weight="900"
+        fill="#f3eedf"
+        text-anchor="middle"
+        letter-spacing="3"
+        font-stretch="condensed">LA</text>
+
+  <!-- Hairline rule between LA and CIE — publisher's-mark convention -->
+  <line x1="14" y1="28" x2="50" y2="28" stroke="#f3eedf" stroke-width="1"/>
+
+  <!-- "CIE" — dominant lockup, condensed and tight, leaning arcade -->
+  <text x="32" y="52"
+        font-family="'Impact', 'Haettenschweiler', 'Arial Narrow Bold', sans-serif"
+        font-size="22"
+        font-weight="900"
+        fill="#f3eedf"
+        text-anchor="middle"
+        letter-spacing="1.2"
+        font-stretch="condensed">CIE</text>
+
+  <!-- Tiny corner ticks — registration-mark detail, gives the seal feel -->
+  <path d="M5 5 L9 5 M5 5 L5 9" stroke="#f3eedf" stroke-width="1" stroke-opacity="0.5"/>
+  <path d="M59 5 L55 5 M59 5 L59 9" stroke="#f3eedf" stroke-width="1" stroke-opacity="0.5"/>
+  <path d="M5 59 L9 59 M5 59 L5 55" stroke="#f3eedf" stroke-width="1" stroke-opacity="0.5"/>
+  <path d="M59 59 L55 59 M59 59 L59 55" stroke="#f3eedf" stroke-width="1" stroke-opacity="0.5"/>
+</svg>

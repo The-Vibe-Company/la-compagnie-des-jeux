@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "tower-defense",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "3470", "--strictPort"],
+      "port": 3470
+    }
+  ]
+}

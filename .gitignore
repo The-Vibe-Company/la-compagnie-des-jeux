@@ -1,0 +1,11 @@
+node_modules/
+dist/
+
+# Local environment / OS
+.env
+.env.local
+.DS_Store
+*.log
+
+# Claude Code: keep launch.json (shared dev server config), ignore local-only settings
+.claude/settings.local.json

@@ -1,0 +1,18 @@
+{
+  "name": "neon-last-stand",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3450 --strictPort",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 3450 --strictPort"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.1.7"
+  }
+}
